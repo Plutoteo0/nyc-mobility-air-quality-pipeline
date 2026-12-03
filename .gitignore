@@ -17,3 +17,5 @@ gold/
 spark-warehouse/
 metastore_db/
 derby.log
+
+integrations/great_expectations/data
